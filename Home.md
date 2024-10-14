@@ -32,22 +32,21 @@ This wiki serves as the comprehensive documentation hub for **OAuth20.Server**, 
 ### API
 
 - **[API Overview](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Overview)**: High-level overview of the API, including concepts, architecture and usage examples.
-- **[Assemblies (DotNetExtensions.OAuth20)](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Assembllies-Overview)**:
-  - [Server](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Assembllies-DotNetExtensions.OAuth20.Server-Overview)
-  - [Server.Abstractions](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Assembllies-DotNetExtensions.OAuth20.Server.Abstractions-Overview)
-  - [Server.Account](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Assembllies-DotNetExtensions.OAuth20.Server.Account-Overview)
-  - [Server.Admin](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Assembllies-DotNetExtensions.OAuth20.Server.Admin-Overview)
-  - [Server.Data](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Assembllies-DotNetExtensions.OAuth20.Server.Data-Overview)
+  - [Server](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Server-Overview)
+  - [Server.Abstractions](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Server.Abstractions-Overview)
+  - [Server.Account](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Server.Account-Overview)
+  - [Server.Admin](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Server.Admin-Overview)
+  - [Server.Domain](https://github.com/DotNetExtensions/OAuth20.Server/wiki/API-Server.Data-Overview)
 
 ### Codebase
 
 - **[Codebase Overview](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Overview)**: Detailed explanation of the project's structure and components.
 - **[Projects (DotNetExtensions.OAuth20)](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-Overview)**:
-  - [Server](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server-Overview)
-  - [Server.Abstractions](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Abstractions-Overview)
-  - [Server.Account](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Account-Overview)
-  - [Server.Admin](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Admin-Overview)
-  - [Server.Data](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-DotNetExtensions.OAuth20.Server.Data-Overview)
+  - [Server](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-Server-Overview)
+  - [Server.Abstractions](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-Server.Abstractions-Overview)
+  - [Server.Account](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-Server.Account-Overview)
+  - [Server.Admin](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-Server.Admin-Overview)
+  - [Server.Domain](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Projects-Server.Domain-Overview)
 - **[Tests](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Tests-Overview)**:
   - [Unit Tests](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Tests-Unit-Overview)
   - [Integration Tests](https://github.com/DotNetExtensions/OAuth20.Server/wiki/Codebase-Tests-Integration-Overview)
@@ -57,8 +56,8 @@ This wiki serves as the comprehensive documentation hub for **OAuth20.Server**, 
 ## GitHub Workflows
 
 - **[GitHub Workflows Overview](https://github.com/DotNetExtensions/OAuth20.Server/wiki/GitHub-Workflows-Overview)**: Overview of our CI/CD processes.
-  - **[CI Workflows](https://github.com/DotNetExtensions/OAuth20.Server/wiki/GitHub-Workflows-CI-Workflows)**: Continuous Integration processes and status.
-  - **[CD Workflows](https://github.com/DotNetExtensions/OAuth20.Server/wiki/GitHub-Workflows-CD-Workflows)**: Continuous Deployment strategies and implementation.
+  - **[CI Workflows](https://github.com/DotNetExtensions/OAuth20.Server/wiki/GitHub-Workflows-CI-Overview)**: Continuous Integration processes and status.
+  - **[CD Workflows](https://github.com/DotNetExtensions/OAuth20.Server/wiki/GitHub-Workflows-CD-Overview)**: Continuous Deployment strategies and implementation.
 
 ## Contributing
 
