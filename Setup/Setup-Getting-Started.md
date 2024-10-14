@@ -1,1 +1,0 @@
-# Setup-Getting-Started.md
